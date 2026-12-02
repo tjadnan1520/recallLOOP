@@ -6,6 +6,12 @@ Test. Miss. Revise. Master. Supports SDG 4 (Quality Education).
     npm install
     npm run dev
 
+## Deploy to Vercel
+1. In Vercel, choose **Add New > Project** and import this repository.
+2. Keep the detected settings (`vercel.json` sets them) and click **Deploy**.
+
+No environment variables are needed. Each push to `main` redeploys.
+
 ## Areas
 - `/` public site
 - `/student` exams, flashcards, assignments, 1:1 booking, chat
